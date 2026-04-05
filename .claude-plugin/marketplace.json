@@ -1,0 +1,36 @@
+{
+  "name": "pr0ta-tools",
+  "owner": {
+    "name": "Jeffery Lando",
+    "email": "jefferylando@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "pr0ta",
+      "source": {
+        "source": "github",
+        "repo": "jeffamerican/pr0ta-plugin"
+      },
+      "description": "Automate creative media production on PR0TA -- AI image, video, audio, and music generation with character consistency, multi-shot continuity, and professional post-production workflows.",
+      "homepage": "https://www.pr0ta.com/downloads/skills",
+      "repository": "https://github.com/jeffamerican/pr0ta-plugin",
+      "author": {
+        "name": "Jeffery Lando"
+      },
+      "keywords": [
+        "pr0ta",
+        "ai-video",
+        "ai-image",
+        "creative-production",
+        "kling",
+        "seedance",
+        "elevenlabs",
+        "nano-banana",
+        "character-consistency",
+        "multi-shot",
+        "filmmaking"
+      ],
+      "license": "MIT"
+    }
+  ]
+}
