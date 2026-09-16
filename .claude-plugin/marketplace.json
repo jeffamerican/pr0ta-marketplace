@@ -8,12 +8,13 @@
     {
       "name": "pr0ta",
       "source": {
-        "source": "github",
-        "repo": "jeffamerican/pr0ta-plugin"
+        "source": "git-subdir",
+        "url": "https://github.com/jeffamerican/pr0ta-agent.git",
+        "path": "claude"
       },
-      "description": "Automate creative media production on PR0TA -- AI image, video, audio, and music generation with character consistency, multi-shot continuity, and professional post-production workflows.",
-      "homepage": "https://www.pr0ta.com/downloads/skills",
-      "repository": "https://github.com/jeffamerican/pr0ta-plugin",
+      "description": "ProtaFilm|maker Skills: automate creative media production on PR0TA (project memory, AI image, video, voice, music, review rooms, downloads, timeline) with the bundled PR0TA MCP connector.",
+      "homepage": "https://www.protafilmmaker.com/downloads/skills/",
+      "repository": "https://github.com/jeffamerican/pr0ta-agent",
       "author": {
         "name": "Jeffery Lando"
       },
